@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Veeragamu Perumal Lalitha — Computer Science Engineering student focused on data analytics, business intelligence and Python.">
+<title>Veeragamu Perumal Lalitha | Data Analytics Portfolio</title>
+<style>
+:root{--paper:#f5f3ed;--ink:#202321;--muted:#68706b;--blue:#3157e8;--line:#deded5;--white:#fffefa;--pale:#e8ecff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:850;letter-spacing:-.06em;font-size:1.15rem}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:26px;font-size:.88rem;color:var(--muted)}.navlinks a:hover{color:var(--blue)}
+.menu{display:none;border:0;background:none;font-size:1.4rem}
+.hero{padding:100px 0 86px;display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center}
+.eyebrow{color:var(--blue);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(3rem,7vw,6.4rem);line-height:.98;letter-spacing:-.075em;margin:20px 0 26px;font-weight:850}
+h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:1.12rem;color:#535c56;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{padding:13px 19px;border-radius:5px;font-weight:750;font-size:.9rem;border:1px solid var(--ink);display:inline-flex;align-items:center;gap:10px;transition:.2s}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #20232118}
+.hero-card{background:var(--ink);color:var(--white);padding:30px;border-radius:8px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.hero-card:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff28;border-radius:50%;right:-95px;top:-90px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff06}
+.monogram{font-size:6.4rem;line-height:1;font-weight:850;letter-spacing:-.1em;color:#fff;position:relative;z-index:1}
+.card-caption{position:relative;z-index:1;color:#c7ccc8;font-size:.9rem}.card-caption strong{display:block;color:white;font-size:1.25rem;margin-bottom:4px}
+.meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:40px;color:var(--muted);font-size:.85rem}.meta b{color:var(--ink)}
+section{padding:78px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:34px}
+.kicker{font-size:.72rem;color:var(--blue);font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.06em;line-height:1.05;margin:10px 0 0}
+.section-note{max-width:390px;color:var(--muted);font-size:.94rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.about-copy{font-size:1.12rem;color:#4f5852}.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:22px;background:var(--white);border:1px solid var(--line);border-radius:6px}.stat strong{font-size:2rem;letter-spacing:-.06em;display:block}.stat span{font-size:.82rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skillbox{padding:23px;background:var(--white);border:1px solid var(--line);border-radius:6px}.skillbox h3{font-size:1rem;margin:0 0 12px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{font-size:.78rem;padding:6px 9px;background:var(--paper);border:1px solid var(--line);border-radius:3px;color:#424a44}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:var(--white);border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.25s}.project:hover{transform:translateY(-5px);box-shadow:0 16px 32px #20232112}
+.project-art{height:190px;padding:22px;background:#e9edff;position:relative;overflow:hidden}.project:nth-child(2) .project-art{background:#e8eee7}.project-art .tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:800}.project-art h3{font-size:1.8rem;letter-spacing:-.06em;max-width:300px;line-height:1.05;margin:18px 0}.bars{position:absolute;right:22px;bottom:20px;display:flex;align-items:end;gap:7px;height:82px}.bars i{display:block;width:15px;background:var(--blue);border-radius:3px 3px 0 0;opacity:.8}.project:nth-child(2) .bars i{background:#56765e}
+.project-body{padding:24px}.project-body h3{font-size:1.25rem;letter-spacing:-.035em;margin:0 0 8px}.project-body p{color:var(--muted);font-size:.91rem;margin:0 0 16px}.project-body ul{padding-left:18px;color:#4f5852;font-size:.87rem}.project-foot{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:20px;font-size:.8rem;color:var(--blue);font-weight:750}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:20px}.timeline-card{padding:25px;background:var(--white);border:1px solid var(--line);border-radius:6px}.date{font-size:.76rem;color:var(--blue);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.timeline-card h3{margin:9px 0 5px;font-size:1.12rem}.timeline-card p{margin:0;color:var(--muted);font-size:.9rem}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu-card{padding:25px;border-left:3px solid var(--blue);background:var(--white)}.edu-card h3{margin:0 0 6px}.edu-card p{margin:0;color:var(--muted);font-size:.9rem}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cert{padding:17px 19px;background:var(--white);border:1px solid var(--line);border-radius:5px;font-size:.9rem}
+.contact{background:var(--ink);color:white;padding:60px;border-radius:8px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.contact p{color:#c5cbc6;max-width:560px}.contact .btn{background:var(--blue);border-color:var(--blue);color:white}
+footer{padding:28px 0;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:15px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.wrap{width:min(100% - 32px,600px)}.navlinks{display:none}.menu{display:block}.hero{padding:65px 0;grid-template-columns:1fr;gap:30px}.hero-card{min-height:250px}.monogram{font-size:5rem}.about-grid,.skills,.projects,.timeline,.edu,.certs{grid-template-columns:1fr}.section-head{display:block}.section-note{margin-top:15px}.contact{padding:30px;grid-template-columns:1fr}.meta{gap:14px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+<a class="brand" href="#">VL<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+<a class="btn" href="Lalitha-Portfolio.pdf" download>Download PDF ↗</a>
+</nav>
+</header>
+<main>
+<div class="wrap">
+<section class="hero" style="border:0">
+<div>
+<div class="eyebrow">Computer Science · Data Analytics</div>
+<h1>Turning data<br>into <em>direction.</em></h1>
+<p class="lead">I'm Veeragamu Perumal Lalitha, a Computer Science Engineering student interested in data analytics and business intelligence. I enjoy finding patterns in data and presenting insights clearly.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↘</a><a class="btn" href="mailto:vplalithalali99@gmail.com">Let's connect ↗</a></div>
+<div class="meta"><span><b>2023–2027</b> · B.Tech CSE</span><span><b>7.88</b> · CGPA</span><span><b>Chittoor</b> · Andhra Pradesh</span></div>
+</div>
+<div class="hero-card"><div class="eyebrow" style="color:#aebcff">Portfolio / 2026</div><div class="monogram">VL.</div><div class="card-caption"><strong>Veeragamu Perumal Lalitha</strong>Data Analytics · Business Intelligence · Python</div></div>
+</section>
+
+<section id="about" class="reveal">
+<div class="section-head"><div><div class="kicker">01 / About</div><h2>Curious by nature.<br>Analytical by practice.</h2></div><p class="section-note">A little about the person behind the dashboards, queries and code.</p></div>
+<div class="about-grid"><p class="about-copy">I am a Computer Science Engineering student building practical skills in data analytics and business intelligence. Through projects, I have explored dashboard development, KPI reporting, data visualization and Python-based application development. I value clear communication, thoughtful problem-solving and learning through hands-on work.</p>
+<div class="stat-grid"><div class="stat"><strong>7.88</strong><span>Current CGPA</span></div><div class="stat"><strong>02</strong><span>Featured projects</span></div><div class="stat"><strong>05+</strong><span>Analytics & development tools</span></div><div class="stat"><strong>2027</strong><span>Expected graduation</span></div></div></div>
+</section>
+
+<section id="skills" class="reveal">
+<div class="section-head"><div><div class="kicker">02 / Capabilities</div><h2>Tools I work with.</h2></div><p class="section-note">A growing toolkit across analytics, programming and web fundamentals.</p></div>
+<div class="skills">
+<div class="skillbox"><h3>Data Analytics</h3><div class="chips"><span class="chip">Data Cleaning</span><span class="chip">Data Analysis</span><span class="chip">Data Visualization</span><span class="chip">KPI Reporting</span></div></div>
+<div class="skillbox"><h3>Business Intelligence</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div></div>
+<div class="skillbox"><h3>Spreadsheets</h3><div class="chips"><span class="chip">Microsoft Excel</span></div></div>
+<div class="skillbox"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">Java</span></div></div>
+<div class="skillbox"><h3>Database & Tools</h3><div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">Git</span><span class="chip">GitHub</span></div></div>
+<div class="skillbox"><h3>Web Fundamentals</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>Projects with purpose.</h2></div><p class="section-note">Hands-on work that brings together data, technology and practical problem-solving.</p></div>
+<div class="projects">
+<article class="project"><div class="project-art"><div class="tag">Power BI · Analytics</div><h3>Sales & operations,<br>made visible.</h3><div class="bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:95%"></i></div></div><div class="project-body"><h3>Blinkit Sales & Operations Analytics Dashboard</h3><p>A two-page Power BI dashboard exploring sales, products, customers and delivery performance.</p><ul><li>Created KPI cards for revenue, orders, items, customers and average order value.</li><li>Used charts and slicers to compare monthly revenue, product categories and delivery status.</li><li>Added navigation between Executive Dashboard and Customer Insights pages.</li></ul><div class="project-foot"><span>Power BI · DAX · Power Query</span><a href="https://github.com/vplalithalali99/blinkit-sales-operations-powerbi" target="_blank" rel="noopener">View on GitHub ↗</a></div></div></article>
+<article class="project"><div class="project-art"><div class="tag">Python · Application</div><h3>Student records,<br>organized simply.</h3><div class="bars"><i style="height:42%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:88%"></i><i style="height:66%"></i><i style="height:96%"></i></div></div><div class="project-body"><h3>Student Management System</h3><p>A desktop application designed to store and manage student records through a simple interface.</p><ul><li>Built the interface using Tkinter.</li><li>Used SQLite to store student information.</li><li>Implemented create, update, delete, search and sorting features.</li></ul><div class="project-foot"><span>Python · Tkinter · SQLite</span><a href="https://github.com/vplalithalali99/Student-Management-System" target="_blank" rel="noopener">View on GitHub ↗</a></div></div></article>
+</div>
+</section>
+
+<section id="experience" class="reveal">
+<div class="section-head"><div><div class="kicker">04 / Experience</div><h2>Learning by building.</h2></div><p class="section-note">Practical exposure and academic foundations that continue to shape my work.</p></div>
+<div class="timeline"><div class="timeline-card"><div class="date">July 2025 – September 2025</div><h3>Web Development Intern · Embrizon Technologies</h3><p>Worked on basic web pages using HTML and CSS, supported page updates and small requirement-based changes, and developed experience in debugging and team collaboration.</p></div><div class="timeline-card"><div class="date">2023 – 2027</div><h3>B.Tech · Computer Science Engineering</h3><p>Building a foundation in computing, programming and problem-solving, with a growing focus on data analytics and business intelligence.</p></div></div>
+</section>
+
+<section id="education" class="reveal">
+<div class="section-head"><div><div class="kicker">05 / Education</div><h2>Academic background.</h2></div></div>
+<div class="edu"><div class="edu-card"><h3>B.Tech – Computer Science Engineering</h3><p>2023–2027 · CGPA: 7.88</p></div><div class="edu-card"><h3>Intermediate (MPC) – Vijayam Junior College</h3><p>2021–2023 · 89%</p></div></div>
+</section>
+
+<section id="certifications" class="reveal">
+<div class="section-head"><div><div class="kicker">06 / Continuous learning</div><h2>Certifications & training.</h2></div></div>
+<div class="certs"><div class="cert">Data Analytics Bootcamp – NoviTech R&D Private Limited (2026)</div><div class="cert">Data Analysis with Excel – IBM (2024)</div><div class="cert">Introduction to Artificial Intelligence – Infosys (2024)</div><div class="cert">Python Deep Learning – Infosys (2024)</div><div class="cert">Java Programming Fundamentals – Infosys (2024)</div></div>
+</section>
+
+<section id="contact" class="reveal">
+<div class="contact"><div><div class="kicker" style="color:#aebcff">07 / Contact</div><h2>Let's make data<br>work smarter.</h2><p>I'm interested in learning opportunities, internships and projects in data analytics and business intelligence. Feel free to connect.</p><div class="chips"><span class="chip">English</span><span class="chip">Telugu</span><span class="chip">Tamil</span><span class="chip">Hindi</span></div></div><div class="actions" style="flex-direction:column"><a class="btn" href="mailto:vplalithalali99@gmail.com">Email me ↗</a><a class="btn" href="https://linkedin.com/in/veeragamu-lalitha" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/vplalithalali99" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>© 2026 Veeragamu Perumal Lalitha</span><span>Designed with clarity · Built with curiosity</span></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
